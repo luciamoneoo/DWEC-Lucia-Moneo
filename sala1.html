@@ -1,13 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Sala 1</title>
-  <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <title>Sala 1</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <h1>Sala 1</h1>
-  <p id="mensaje"></p>
-  <script src="js/sala1.js"></script>
+
+    <h1>Sala 1: El ordenador bloqueado</h1>
+
+    <p>Has encontrado un ordenador con contraseña.</p>
+    <p>Investiga las pistas para conseguir desbloquearlo.</p>
+
+    <!-- Botón para consultar la pista -->
+    <button onclick="mostrarPista()">Ver pista</button>
+
+    <!-- Aquí se mostrará la pista -->
+    <p id="mensaje"></p>
+
+    <!-- Campo para introducir la contraseña -->
+    <input type="text" id="respuesta" placeholder="Contraseña">
+
+    <button onclick="comprobar()">Desbloquear ordenador</button>
+
+    <script src="js/sala1.js"></script>
+
 </body>
 </html>
