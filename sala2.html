@@ -1,13 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Sala 2</title>
-  <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <title>Sala 2</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <h1>Sala 2</h1>
-  <p id="mensaje"></p>
-  <script src="js/sala2.js"></script>
+
+    <h1>Sala 2: Las pistas ocultas</h1>
+
+    <p>Has encontrado varias pistas numéricas en el laboratorio.</p>
+
+    <p>Elimina los números mayores que 9, elimina los repetidos
+        y ordena los números de menor a mayor.</p>
+
+    <!-- Botón para mostrar las pistas -->
+    <button onclick="mostrarPistas()">Ver pistas</button>
+
+    <!-- Aquí aparecerán las pistas -->
+    <p id="mensaje"></p>
+
+    <!-- Campo para introducir el código -->
+    <input type="text" id="respuesta" placeholder="Código">
+
+    <button onclick="comprobar()">Desbloquear puerta</button>
+
+    <script src="js/sala2.js"></script>
+
 </body>
 </html>
