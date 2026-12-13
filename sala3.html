@@ -1,13 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Sala 3</title>
-  <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <title>Sala 3</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <h1>Sala 3</h1>
-  <p id="mensaje"></p>
-  <script type="module" src="js/sala3.js"></script>
+
+    <h1>Sala 3: La puerta de seguridad</h1>
+
+    <p>Has llegado a la última sala del laboratorio.</p>
+    <p>Descubre el código para abrir la puerta y escapar.</p>
+
+    <!-- Botón para mostrar la pista -->
+    <button id="botonPista">Ver pista</button>
+
+    <p id="mensaje"></p>
+
+    <!-- Campo para introducir el código -->
+    <input type="text" id="respuesta" placeholder="Código">
+
+    <button id="botonAbrir">Abrir puerta</button>
+
+    <!-- Enlazamos el JavaScript como módulo -->
+    <script type="module" src="js/sala3.js"></script>
+
 </body>
 </html>
