@@ -12,3 +12,34 @@ function mostrarPista() {
 
 // Conectamos el botón con la función
 document.getElementById("botonPista").addEventListener("click", mostrarPista);
+
+// Función para comprobar el código de seguridad
+function comprobar() {
+
+    // Recogemos el código introducido por el jugador
+    let respuesta = document.getElementById("respuesta").value;
+
+    try {
+
+        // Comprobamos si el código es incorrecto
+        if (!puertaFinal.comprobarCodigo(respuesta)) {
+            throw new Error("Código incorrecto. Inténtalo otra vez.");
+        }
+
+        // Llamamos al método heredado de la clase Puerta
+        puertaFinal.abrir();
+
+        alert("¡Puerta desbloqueada!");
+
+        // Pasamos a la pantalla de victoria
+        window.location.href = "victoria.html";
+
+    } catch (error) {
+
+        // Mostramos el mensaje del error
+        alert(error.message);
+    }
+}
+
+// Conectamos el botón de abrir con la función comprobar
+document.getElementById("botonAbrir").addEventListener("click", comprobar);
